@@ -1,0 +1,1 @@
+g++ -std=c++11 main.cpp Battlefield.cpp LinkedList.cpp queue.cpp -o main
